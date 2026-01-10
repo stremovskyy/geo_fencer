@@ -11,6 +11,6 @@ require (
 require (
 	github.com/deckarep/golang-set v1.8.0 // indirect
 	github.com/kpawlik/geojson v0.0.0-20171201195549-1a4f120c6b41 // indirect
-	github.com/sirupsen/logrus v1.9.0 // indirect
+	github.com/sirupsen/logrus v1.9.1 // indirect
 	golang.org/x/sys v0.5.0 // indirect
 )
